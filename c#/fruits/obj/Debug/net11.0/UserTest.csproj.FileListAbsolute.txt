@@ -1,0 +1,17 @@
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.AssemblyInfoInputs.cache
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.AssemblyInfo.cs
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.csproj.CoreCompileInputs.cache
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.sourcelink.json
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest.deps.json
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest.runtimeconfig.json
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest.runtimeconfig.dev.json
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest.dll
+/Users/yutotuji/Desktop/study/c#/fruits/bin/Debug/net11.0/UserTest.pdb
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.dll
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/refint/UserTest.dll
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.pdb
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.genruntimeconfig.cache
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/ref/UserTest.dll
+/Users/yutotuji/Desktop/study/c#/fruits/obj/Debug/net11.0/UserTest.csproj.Up2Date

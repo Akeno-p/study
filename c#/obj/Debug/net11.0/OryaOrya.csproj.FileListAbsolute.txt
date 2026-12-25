@@ -1,0 +1,17 @@
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.GeneratedMSBuildEditorConfig.editorconfig
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.AssemblyInfoInputs.cache
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.AssemblyInfo.cs
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.csproj.CoreCompileInputs.cache
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.sourcelink.json
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya.deps.json
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya.runtimeconfig.json
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya.runtimeconfig.dev.json
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya.dll
+/Users/yutotuji/Desktop/study/c#/bin/Debug/net11.0/OryaOrya.pdb
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.dll
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/refint/OryaOrya.dll
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.pdb
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.genruntimeconfig.cache
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/ref/OryaOrya.dll
+/Users/yutotuji/Desktop/study/c#/obj/Debug/net11.0/OryaOrya.csproj.Up2Date
